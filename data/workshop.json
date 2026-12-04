@@ -1,0 +1,92 @@
+{
+  "links": [
+    {
+      "id": "A",
+      "datagramsPerSecond": 2
+    },
+    {
+      "id": "B",
+      "datagramsPerSecond": 3
+    }
+  ],
+  "assets": [
+    {
+      "serial": "SUP-76",
+      "gen": "ipv4-only",
+      "link": "A"
+    },
+    {
+      "serial": "USB-4",
+      "gen": "dual-stack",
+      "link": "B"
+    }
+  ],
+  "announcements": [
+    {
+      "at": 0,
+      "link": "A",
+      "service": "Bench A._gse-diag._tcp.local.",
+      "host": "diag.local.",
+      "addr": "192.0.2.24",
+      "port": 10090,
+      "ttl": 120,
+      "serial": "SUP-76"
+    },
+    {
+      "at": 100,
+      "link": "B",
+      "service": "Bench A._gse-diag._tcp.local.",
+      "host": "diag.local.",
+      "addr": "192.0.2.24",
+      "port": 10090,
+      "ttl": 30,
+      "serial": "USB-4"
+    },
+    {
+      "at": 260,
+      "link": "B",
+      "service": "Bench A._gse-diag._tcp.local.",
+      "host": "diag.local.",
+      "addr": "192.0.2.24",
+      "port": 10090,
+      "ttl": 0,
+      "serial": "USB-4"
+    }
+  ],
+  "changes": [
+    {
+      "at": 370,
+      "serial": "SUP-76",
+      "link": "B",
+      "newAddr": "192.0.2.29"
+    },
+    {
+      "at": 410,
+      "serial": "USB-4",
+      "link": "A",
+      "newAddr": "192.0.2.24"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "H22",
+      "serial": "SUP-76"
+    },
+    {
+      "id": "H23",
+      "serial": "USB-4"
+    }
+  ],
+  "datagrams": [
+    {
+      "link": "A",
+      "description": "查询维修服务类型",
+      "hex": "000000000001000000000000095f6773652d64696167045f746370056c6f63616c00000c0001"
+    },
+    {
+      "link": "B",
+      "description": "查询诊断主机的 IPv4 地址",
+      "hex": "0000000000010000000000000464696167056c6f63616c0000010001"
+    }
+  ]
+}
